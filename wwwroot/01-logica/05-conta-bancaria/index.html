@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conta bancária</title>
+  <link rel="stylesheet" href="/_comum/base.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="/_comum/testar.js"></script>
+  <script src="teste.js"></script>
+</head>
+<body>
+  <header class="enunciado">
+    <a href="/">← Todos os exercícios</a>
+    <h1>Conta bancária</h1>
+    <ol>
+      <li><code>criarConta(saldoInicial)</code> retorna um objeto com os métodos <code>depositar(valor)</code>, <code>sacar(valor)</code>, <code>saldo()</code> e <code>extrato()</code>.</li>
+      <li><code>depositar</code> e <code>sacar</code> retornam <code>true</code> se deu certo e <code>false</code> se o valor for inválido (≤ 0) ou faltar saldo.</li>
+      <li><code>extrato()</code> retorna um array como <code>[{ tipo: "deposito", valor: 50 }, { tipo: "saque", valor: 20 }]</code>, só com as operações que deram certo.</li>
+      <li>O saldo não pode ser alterado por fora (ex.: <code>conta.saldo = 999</code> não deve existir como forma de ganhar dinheiro).</li>
+    </ol>
+  </header>
+
+  <main>
+    <p>Exercício de lógica: teste sua função pelo console (F12).</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Batalha RPG</title>
+  <link rel="stylesheet" href="/_comum/base.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="/_comum/testar.js"></script>
+  <script src="teste.js"></script>
+</head>
+<body>
+  <header class="enunciado">
+    <a href="/">← Todos os exercícios</a>
+    <h1>Batalha RPG</h1>
+    <ol>
+      <li>Herói e monstro começam com 100 de vida (<code>#vida-heroi</code>, <code>#vida-monstro</code>).</li>
+      <li><code>calcularDano(min, max)</code>: número <strong>inteiro</strong> aleatório entre <code>min</code> e <code>max</code>, inclusive.</li>
+      <li><code>#atacar</code>: o herói tira de 10 a 20 do monstro; se o monstro sobreviver, ele tira de 5 a 15 do herói.</li>
+      <li>A vida nunca fica negativa. No fim, mostre <code>Vitória</code> ou <code>Derrota</code> em <code>#resultado</code> e desabilite o <code>#atacar</code>.</li>
+      <li><code>#reiniciar</code> volta tudo ao começo.</li>
+    </ol>
+  </header>
+
+  <main>
+    <p>Herói: <strong id="vida-heroi">100</strong></p>
+    <p>Monstro: <strong id="vida-monstro">100</strong></p>
+    <button id="atacar">Atacar</button>
+    <button id="reiniciar">Reiniciar</button>
+    <p id="resultado"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

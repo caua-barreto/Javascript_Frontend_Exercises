@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validação de formulário</title>
+  <link rel="stylesheet" href="/_comum/base.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="/_comum/testar.js"></script>
+  <script src="teste.js"></script>
+</head>
+<body>
+  <header class="enunciado">
+    <a href="/">← Todos os exercícios</a>
+    <h1>Validação de formulário</h1>
+    <ol>
+      <li>No envio do formulário, <strong>impeça o recarregamento</strong> da página.</li>
+      <li>Regras: nome com 3 letras ou mais (sem contar espaços nas pontas), email contendo <code>@</code>, senha com 6 caracteres ou mais.</li>
+      <li>Mostre em <code>#mensagem</code> a primeira regra quebrada: <code>Nome inválido</code>, <code>Email inválido</code> ou <code>Senha curta</code>.</li>
+      <li>Se estiver tudo certo, mostre <code>Bem-vindo, NOME!</code>.</li>
+    </ol>
+  </header>
+
+  <main>
+    <form id="cadastro" novalidate>
+      <label>Nome <input id="nome"></label>
+      <label>Email <input id="email" type="email"></label>
+      <label>Senha <input id="senha" type="password"></label>
+      <button>Cadastrar</button>
+    </form>
+    <p id="mensagem"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

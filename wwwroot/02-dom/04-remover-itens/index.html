@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Remover itens</title>
+  <link rel="stylesheet" href="/_comum/base.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="/_comum/testar.js"></script>
+  <script src="teste.js"></script>
+</head>
+<body>
+  <header class="enunciado">
+    <a href="/">← Todos os exercícios</a>
+    <h1>Remover itens</h1>
+    <ol>
+      <li>Clicar no botão <code>×</code> de um item remove aquele item.</li>
+      <li>Atualize <code>#restantes</code> com a quantidade de itens que sobraram.</li>
+      <li>Use <strong>um único</strong> <code>addEventListener</code> no <code>#lista</code> (delegação). Assim itens criados depois também funcionam.</li>
+    </ol>
+  </header>
+
+  <main>
+    <ul id="lista">
+      <li>Arroz <button class="remover">×</button></li>
+      <li>Feijão <button class="remover">×</button></li>
+      <li>Café <button class="remover">×</button></li>
+    </ul>
+    <p>Restantes: <span id="restantes">3</span></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

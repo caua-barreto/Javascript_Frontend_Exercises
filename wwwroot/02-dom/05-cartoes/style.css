@@ -1,0 +1,4 @@
+/* Estilos deste exercício. Pode mudar à vontade. */
+#vitrine { display: flex; gap: 1rem; flex-wrap: wrap; }
+.cartao { border: 1px solid #d1d5db; border-radius: 8px; padding: 1rem; min-width: 10rem; }
+.cartao.caro { border-color: #dc2626; }

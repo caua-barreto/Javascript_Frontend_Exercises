@@ -1,0 +1,3 @@
+/* Estilos deste exercício. Pode mudar à vontade. */
+.feita span { text-decoration: line-through; opacity: .5; }
+#tarefas span { cursor: pointer; margin-right: .5rem; }

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrinho de compras</title>
+  <link rel="stylesheet" href="/_comum/base.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="/_comum/testar.js"></script>
+  <script src="teste.js"></script>
+</head>
+<body>
+  <header class="enunciado">
+    <a href="/">← Todos os exercícios</a>
+    <h1>Carrinho de compras</h1>
+    <ol>
+      <li>Clicar em um botão <code>.comprar</code> adiciona o produto (use <code>data-nome</code> e <code>data-preco</code>).</li>
+      <li>Cada produto aparece uma vez em <code>#carrinho</code>, como <code>&lt;li&gt;</code> no formato <code>2x Café</code>.</li>
+      <li>Cada <code>li</code> tem um <code>&lt;button class="tirar"&gt;</code> que diminui 1; chegando a 0, o item some.</li>
+      <li><code>#total</code> mostra o total com 2 casas e ponto, ex.: <code>27.50</code>.</li>
+    </ol>
+  </header>
+
+  <main>
+    <button class="comprar" data-nome="Café" data-preco="12.50">Café R$ 12,50</button>
+    <button class="comprar" data-nome="Pão" data-preco="2.50">Pão R$ 2,50</button>
+    <ul id="carrinho"></ul>
+    <p>Total: R$ <span id="total">0.00</span></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Busca ao digitar</title>
+  <link rel="stylesheet" href="/_comum/base.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="/_comum/testar.js"></script>
+  <script src="teste.js"></script>
+</head>
+<body>
+  <header class="enunciado">
+    <a href="/">← Todos os exercícios</a>
+    <h1>Busca ao digitar</h1>
+    <ol>
+      <li>Enquanto o usuário digita em <code>#busca</code>, esconda (<code>hidden = true</code>) os itens que não contêm o texto.</li>
+      <li>Ignore maiúsculas/minúsculas <strong>e acentos</strong>: <code>jo</code> acha <code>João</code> e <code>joao</code> também. Pesquise sobre <code>normalize</code>.</li>
+      <li>Se nenhum item aparecer, mostre o <code>#nada</code>; caso contrário, esconda-o.</li>
+    </ol>
+  </header>
+
+  <main>
+    <input id="busca" placeholder="Buscar nome">
+    <ul id="lista">
+      <li>João</li>
+      <li>Maria</li>
+      <li>José</li>
+      <li>Ana</li>
+    </ul>
+    <p id="nada" hidden>Nenhum resultado</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

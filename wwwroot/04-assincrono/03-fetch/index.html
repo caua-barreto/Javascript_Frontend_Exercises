@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buscar dados com fetch</title>
+  <link rel="stylesheet" href="/_comum/base.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="/_comum/testar.js"></script>
+  <script src="teste.js"></script>
+</head>
+<body>
+  <header class="enunciado">
+    <a href="/">← Todos os exercícios</a>
+    <h1>Buscar dados com fetch</h1>
+    <ol>
+      <li>Ao clicar em <code>#carregar</code>, busque o arquivo <code>dados.json</code> com <code>fetch</code>.</li>
+      <li>Enquanto carrega, mostre <code>Carregando...</code> em <code>#status</code>.</li>
+      <li>Deu certo: crie um <code>&lt;li&gt;</code> por livro em <code>#livros</code> no formato <code>Título - Autor</code> e limpe o <code>#status</code>.</li>
+      <li>Deu errado (<code>response.ok</code> falso ou exceção): mostre <code>Erro ao carregar</code> em <code>#status</code>.</li>
+      <li>Clicar duas vezes não pode duplicar a lista.</li>
+    </ol>
+  </header>
+
+  <main>
+    <button id="carregar">Carregar livros</button>
+    <p id="status"></p>
+    <ul id="livros"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

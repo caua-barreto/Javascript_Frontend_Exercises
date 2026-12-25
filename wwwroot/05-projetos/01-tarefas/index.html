@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de tarefas</title>
+  <link rel="stylesheet" href="/_comum/base.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="/_comum/testar.js"></script>
+  <script src="teste.js"></script>
+</head>
+<body>
+  <header class="enunciado">
+    <a href="/">← Todos os exercícios</a>
+    <h1>Lista de tarefas</h1>
+    <ol>
+      <li>Enviar o formulário adiciona um <code>&lt;li&gt;</code> em <code>#tarefas</code> (ignore texto vazio) e limpa o campo.</li>
+      <li>Cada <code>li</code> tem um <code>&lt;span&gt;</code> com o texto e um <code>&lt;button class="excluir"&gt;</code>.</li>
+      <li>Clicar no <code>span</code> liga ou desliga a classe <code>feita</code> no <code>li</code>. Clicar em excluir remove.</li>
+      <li>Salve no <code>localStorage</code>: ao recarregar a página, as tarefas (e o que está feito) continuam.</li>
+    </ol>
+  </header>
+
+  <main>
+    <form id="nova">
+      <input id="texto" placeholder="O que fazer?">
+      <button>Adicionar</button>
+    </form>
+    <ul id="tarefas"></ul>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
